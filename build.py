@@ -56,7 +56,9 @@ def media(line, slug, up, first=False):
     head, alt, caption = (x.strip() for x in line.split('|'))
     kind, name, *more = head.split()
     if kind == '@chart':
-        return f'<figure class="{" ".join(["drawn"] + more)}">{chart(f"{slug}/{name}", up, alt)}<figcaption>{inline(caption)}</figcaption></figure>'
+        drawn = chart(f"{slug}/{name}", up, alt); box = re.search(r'viewBox="([^"]+)"', drawn)
+        w, h = map(float, box[1].split()[2:]) if box else (3, 2)  # charts without a viewBox lay themselves out
+        return f'<figure class="{" ".join(["drawn"] + more)}" style="--w:{w / h:.3f}">{drawn}<figcaption>{inline(caption)}</figcaption></figure>'
     src = asset(slug, name)
     if kind == '@image':
         w, h = Image.open(ROOT / src).size
@@ -114,7 +116,7 @@ def article(slug, up, href):
                   + f'<p class="next"><a href="{back}">All {group}</a><a href="{href(after)}">Next: {inline(read(after)[0]["title"])} →</a></p>')
 
 
-ABOUT = '<p class="me">I\'m Matteo Paolini, a mechatronics engineer. I graduate in February 2027 and I\'m looking for a PhD or an R&amp;D position. <a href="{up}#about">About me</a> · <a href="{up}assets/Matteo-Paolini-CV.pdf">CV</a></p>'
+ABOUT = '<p class="me">I\'m Matteo Paolini, a mechatronics engineer. I graduate in February 2027 and I\'m looking for a PhD, an R&amp;D position or an internship. <a href="{up}#about">About me</a> · <a href="{up}assets/Matteo-Paolini-CV.pdf">CV</a></p>'
 
 SCRIPT = '''<script>
 { const root=document.documentElement;

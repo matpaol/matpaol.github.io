@@ -37,3 +37,4 @@ main{flex:1;padding-block:clamp(36px,7vh,64px) 64px} main>section[hidden]{displa
 .chart .route{fill:none;stroke:var(--blue);stroke-linejoin:round;stroke-linecap:round} .chart .end{fill:var(--bg);stroke:var(--blue)} .chart .halo{font-weight:600;stroke:var(--bg);stroke-width:.35em;stroke-linejoin:round;paint-order:stroke}
 .chart[viewBox]{height:auto;overflow:hidden;outline:1px solid var(--line);outline-offset:-1px} .chart .curve{fill:none;stroke-linejoin:round} .chart .blueline{stroke:var(--blue)} .chart .greyline{stroke:var(--mark)} .chart .band{fill:var(--line);opacity:.5} .case .drawn{max-width:720px} .case .drawn.wide{max-width:none}
 .case .me{margin-top:36px;color:var(--soft);font-size:15.5px}
+.case .row .drawn{max-width:none} .chart .ln{fill:none;stroke:currentColor;stroke-width:1.5}

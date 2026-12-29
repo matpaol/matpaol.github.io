@@ -28,6 +28,7 @@ The maker of Dragon Skin 20, the silicone we used, doesn't publish the kind of m
 The mould is printed in PLA and screwed together, so it opens without tearing the finger and can be used again. Compressed air frees the silicone from the core. The finished fingers work at 0.5 bar.
 
 @row
+@image tentacle-mould-parts.webp plain | Drawing of the mould: the base, the core and the two halves | The drawing: base, core and halves of the mould.
 @image tentacle-mold-printed.webp | Blue 3D-printed mould held in a hand | The mould, closed, with the core inside.
 @video tentacle-casting.mp4 tentacle-casting-poster.webp | Silicone being poured into the mould | Pouring the silicone.
 @image tentacle-cast-finger.webp | Translucent silicone finger on a table | A finger, out of the mould.
@@ -36,13 +37,22 @@ The mould is printed in PLA and screwed together, so it opens without tearing th
 
 **The holder took three versions.** In the first the air pressure blew the fingers off their connectors. The second gripped them from the outside too, but they sat too close together for larger objects. In the third they slide along a rail and are screwed in place, so the opening can be changed. For small fruit, 7.5 cm from the centre worked best.
 
+**An Arduino runs everything.** It turns the servos of the arm and switches the pump and the valves through transistors, because its pins can't give enough current. The diode takes the voltage spike when a coil is switched off.
+
+@row
+@chart control.svg | Flow chart of the control: wait for a command, then move the arm if the angles are within the limits, switch the pump on if the fingers are not inflated yet, or switch it off to release | The control logic, as designed with a pump.
+@chart circuit.svg | Circuit: an Arduino pin drives a MOSFET through a 1 kilo-ohm resistor, with 10 kilo-ohm to ground; the transistor switches a pump or a valve with a diode across it | One of the switching stages.
+@end
+
 If the power fails, the valve lets the air out and the fingers relax.
 
 ## Result
 The prototype lifts an apple with its four fingers, on an arm with two joints. If one finger misses, the other three can still hold on. The shoulder needs 2.40 N·m, more than our servos can give directly, so it goes through a belt reduction. Each finger has its own connector and can be swapped without taking the gripper apart.
 
+@image tentacle-prototype-arm.webp | The gripper on its two-joint arm, with the electronics on the base | The finished prototype, with the arm and the electronics.
+
 @row
-@image tentacle-robot-assembled.webp | The gripper mounted on its two-joint arm | The finished prototype.
+@image tentacle-robot-assembled.webp | The four fingers on their blue holder, seen up close | The fingers on their holder.
 @image tentacle-exploded.webp plain | Exploded view of the gripper and of a single finger with its connector | The gripper taken apart and, on the right, one finger with its connector.
 @end
 

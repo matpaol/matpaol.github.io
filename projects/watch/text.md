@@ -21,7 +21,11 @@ A laser cuts each aluminium sheet into three panels, with 608 blanks per panel. 
 
 @row
 @image watch-panel.webp plain | Drawing of a panel with 608 blanks | One panel, with 608 blanks.
-@image watch-m-internal.webp plain | Blank with its cavity milled | The cavity.
+@end
+
+@row
+@image watch-m-roughing.webp plain | Blank after the first rough milling | The first, rough milling.
+@image watch-m-internal.webp plain | Blank with its cavity milled | The cavity, finished.
 @end
 
 After that each blank is cut out and clamped in a vice we designed for it. The outside, the strap slots, the crown and the button are machined there. The last step is half an hour of tumbling with plastic cones, which smooths the surface and leaves the edges alone.
