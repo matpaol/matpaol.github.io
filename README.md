@@ -30,4 +30,4 @@ The first lines are `title`, `summary`, `people`, `context` and, if any, `links`
 `{{chart slug/thumb.svg}}` in `home.html` puts a chart on a card.
 
 A new project also needs a line in `PROJECTS` in `build.py` and a card in `home.html`.
-A new thesis note is an `<article>` at the top of "Notes from the thesis" (`id="log"`), inside Research in `home.html`.
+A new thesis note goes in the `note` block of the Gazebo part (`id="log"`), inside Research in `home.html`.

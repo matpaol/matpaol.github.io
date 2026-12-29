@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 218">
+<text x="10" y="20" font-size="16">Suggested</text><text x="410" y="20" font-size="16" text-anchor="end" class="num">3,075</text><rect x="10" y="28" width="400" height="16" class="track"/><rect x="10" y="28" width="400.0" height="16" class="blue"/>
+<text x="10" y="72" font-size="16">Fit the opening of the gripper</text><text x="410" y="72" font-size="16" text-anchor="end" class="num">1,826</text><rect x="10" y="80" width="400" height="16" class="track"/><rect x="10" y="80" width="237.5" height="16" class="blue"/>
+<text x="10" y="124" font-size="16">Free of collisions</text><text x="410" y="124" font-size="16" text-anchor="end" class="num">9</text><rect x="10" y="132" width="400" height="16" class="track"/><rect x="10" y="132" width="2.5" height="16" class="blue"/>
+<text x="10" y="176" font-size="16">Used</text><text x="410" y="176" font-size="16" text-anchor="end" class="num">1</text><rect x="10" y="184" width="400" height="16" class="track"/><rect x="10" y="184" width="2.5" height="16" class="blue"/>
+</svg>
