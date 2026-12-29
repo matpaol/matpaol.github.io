@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="142">
+<!-- Share of healthy samples flagged as faulty. Source: the two values printed in the original chart and in the text. -->
+<text x="0" y="14">Regime where the faults were recorded</text>
+<rect x="0" y="23" width="100%" height="22" class="track"/>
+<rect x="0" y="23" width="52.60%" height="22" class="blue"/>
+<text x="52.60%" y="40" dx="8" class="num">52.6%</text>
+<text x="0" y="78">The other 44 regimes</text>
+<rect x="0" y="87" width="100%" height="22" class="track"/>
+<rect x="0" y="87" width="1.10%" height="22" class="blue"/>
+<text x="1.10%" y="104" dx="8" class="num">1.1%</text>
+<text x="0" y="132" class="soft">0</text>
+<text x="100%" y="132" text-anchor="end" class="soft">100% of the healthy samples</text>
+</svg>

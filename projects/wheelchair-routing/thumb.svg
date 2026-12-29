@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 220 840 560">
+<!-- Streets and route from the original A* map (method_astar/astar_route.png), recoloured. -->
+<image href="{{up}}assets/wheelchair-streets.webp" x="20" y="180" width="960" height="640"/>
+<polyline points="720,699 712,699 707,694 707,692 700,687 693,676 683,656 681,649 677,641 672,636 670,630 664,624 639,610 631,603 625,590 624,579 621,575 605,575 574,549 545,535 536,534 535,531 531,528 452,490 449,487 449,470 388,397 379,389 357,360 332,353 327,347 327,343 322,332 294,309 289,307 289,305 279,295" class="route" stroke-width="13"/>
+<circle cx="720.2" cy="699.2" r="19" class="end" stroke-width="13"/><circle cx="278.8" cy="295" r="19" class="end" stroke-width="13"/>
+<text x="752" y="720" font-size="58" text-anchor="start" class="halo">ULB</text><text x="318" y="296" font-size="58" text-anchor="start" class="halo">Gare du Midi</text>
+</svg>

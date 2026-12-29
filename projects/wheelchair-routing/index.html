@@ -1,7 +1,84 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme:dark)">
-<title>Wheelchair-accessible routing in Brussels — Matteo Paolini</title><meta name="description" content="Comparing A*, constraint filtering and MDP planning on OpenStreetMap graphs enriched with slope, width, curb and surface data."><link rel="canonical" href="https://matpaol.github.io/projects/wheelchair-routing/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Matteo Paolini"><meta property="og:title" content="Wheelchair-accessible routing in Brussels — Matteo Paolini"><meta property="og:description" content="Comparing A*, constraint filtering and MDP planning on OpenStreetMap graphs enriched with slope, width, curb and surface data."><meta property="og:url" content="https://matpaol.github.io/projects/wheelchair-routing/"><meta property="og:image" content="https://matpaol.github.io/assets/og-card.png">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='17' fill='%232457ff'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-size='28' font-weight='700' letter-spacing='-2' fill='white'%3EMP%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="../../styles.css?v=b2289c9fde0c">
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"4b2e7c8361d5458f8de2fc44bc58b2a4"}'></script><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","z489tdghd6");</script></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="nav wrap"><a class="brand" href="../../index.html">MATTEO PAOLINI</a><nav aria-label="Main navigation"><a href="../../work.html">Work</a><a href="../../index.html#about">About</a><a class="nav-cta" href="../../index.html#contact">Contact</a></nav></header><main id="main-content"><section class="case-hero wrap" id="top"><a class="text-link back" href="../../work.html">← All work</a><p class="label">AI planning</p><h1>Wheelchair-accessible routing in Brussels</h1><p class="page-lead">Comparing A*, constraint filtering and MDP planning on OpenStreetMap graphs enriched with slope, width, curb and surface data.</p><dl class="metrics"><div><dt>benchmark scenarios</dt><dd>8</dd></div><div><dt>routes found by A* and MDP</dt><dd>8 / 8</dd></div></dl><div class="case-summary"><ul class="tldr"><li>Plans routes that respect a maximum slope (8%) and minimum width (1.2 m), with a controlled fallback when no route exists.</li><li>I was responsible for the shared map pipeline, graph attributes, configuration and benchmark integration.</li></ul><dl class="case-meta"><div><dt>My role</dt><dd>Map pipeline, edge attributes, configuration, benchmark integration</dd></div><div><dt>Team</dt><dd>Fatima Ben Mostefa, Francesca Grasso, Lara Moreno, Matteo Paolini</dd></div><div><dt>Context</dt><dd>Techniques of AI (INFO-H410), ULB Brussels</dd></div><div><dt>Period</dt><dd>2026</dd></div></dl></div><ul class="tool-list" aria-label="Tools"><li>Python</li><li>OpenStreetMap / NetworkX</li><li>A*</li><li>CSP</li><li>MDP</li></ul></section><div class="case-layout wrap"><aside><nav class="case-nav" aria-label="Case study sections"><a href="#pipeline">Pipeline</a><a href="#results">Results</a><a href="#resources">Resources</a></nav></aside><div class="case-content"><section id="pipeline" class="case-section"><p class="section-number">01</p><h2>Pipeline</h2><p>The pipeline geocodes the endpoints, downloads only the area around them (500 m margin) and caches the graph. Edges are enriched with slope, width, curb, surface and wheelchair tags. If no route satisfies the constraints, the area grows and the limits relax to 15% slope and 1.0 m width, while absolute exclusions stay in place.</p></section><section id="results" class="case-section"><p class="section-number">02</p><h2>Results</h2><p>On eight Brussels scenarios A* and the MDP planner found routes in all eight, the CSP planner in seven. Interactive maps make each comparison inspectable.</p><div class="figure-row"><figure class=""><a class="zoom" href="../../assets/wheelchair-astar-route.webp" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="../../assets/wheelchair-astar-route.webp" width="1000" height="996" loading="lazy" decoding="async" alt="A* route from ULB to Gare du Midi on the Brussels street graph"></a><figcaption>A* route, ULB → Gare du Midi, on the OpenStreetMap graph (24,680 nodes).</figcaption></figure><figure class=""><a class="zoom" href="../../assets/wheelchair-astar-vs-dijkstra.webp" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="../../assets/wheelchair-astar-vs-dijkstra.webp" width="1000" height="879" loading="lazy" decoding="async" alt="Scatter plot of nodes expanded by A* versus Dijkstra on 8 Brussels routes"></a><figcaption>Nodes expanded, A* vs Dijkstra, on the 8 routes: A* expands 19% of Dijkstra&#x27;s nodes on average.</figcaption></figure></div><figure><div class="map-demo"><button class="map-load" type="button" data-map="../../assets/wheelchair-scenario-1.html" data-title="Wheelchair routing — scenario 1">Explore the route map ↗</button></div><figcaption>Route comparison for scenario 1. A research prototype: OpenStreetMap accessibility data is incomplete and routes are not field-validated. <a href="../../assets/wheelchair-scenario-1.html" target="_blank" rel="noopener">Open full screen ↗</a></figcaption></figure></section><section id="resources" class="case-section"><p class="section-number">03</p><h2>Resources</h2><div class="resources"><a class="resource" href="https://github.com/francescagrasso02/TechniquesOfAI">Repository<span aria-hidden="true">↗</span></a></div></section></div></div></main><footer id="contact" class="wrap"><p class="label">CONTACT</p><div class="email-container"><a class="email" href="mailto:paolini134@gmail.com">Let’s talk<span>↗</span></a><button class="copy" id="copy-email" type="button">Copy email</button><div class="toast" id="toast" role="status" aria-live="polite"></div></div><p class="contact-address"><a href="mailto:paolini134@gmail.com">paolini134@gmail.com</a></p><nav class="profile-links" aria-label="Professional profiles"><a href="https://github.com/matpaol">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/matpaolini/">LinkedIn <span aria-hidden="true">↗</span></a></nav><div class="footer-bottom"><span>© 2026 Matteo Paolini</span><a href="../../assets/Matteo-Paolini-CV.pdf">CV (PDF)</a><a href="#top">Back to top ↑</a></div></footer><script src="../../script.js?v=51f37a95b011" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wheelchair routes in Brussels · Matteo Paolini</title>
+<meta name="description" content="The shortest way is not always one you can roll on. We compared three ways to plan one you can. I built the map data, one of the planners and the comparison.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#121416" media="(prefers-color-scheme:dark)">
+<link rel="canonical" href="https://matpaol.github.io/projects/wheelchair-routing/"><meta property="og:type" content="website"><meta property="og:site_name" content="Matteo Paolini"><meta property="og:title" content="Wheelchair routes in Brussels · Matteo Paolini"><meta property="og:description" content="The shortest way is not always one you can roll on. We compared three ways to plan one you can. I built the map data, one of the planners and the comparison."><meta property="og:url" content="https://matpaol.github.io/projects/wheelchair-routing/"><meta property="og:image" content="https://matpaol.github.io/assets/og-card.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231e3fd0'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='white'%3EMP%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../site.css?v=eff451dff3">
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"4b2e7c8361d5458f8de2fc44bc58b2a4"}'></script><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","z489tdghd6");</script>
+</head>
+<body>
+<header class="bar"><a class="name" href="../../">Matteo Paolini</a>
+<nav aria-label="Main"><a href="../../#research">Research</a><a href="../../#projects" aria-current="true">Projects</a><a href="../../#about">About</a></nav>
+<button id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button></header>
+<main class="case"><a class="back" href="../../#projects">← Projects</a><h1 tabindex="-1">Wheelchair routes in Brussels</h1><p class="lead">The shortest way is not always one you can roll on. We compared three ways to plan one you can. I built the map data, one of the planners and the comparison.</p><p class="who"><b>Matteo Paolini</b>, in a team of four<br><span class="soft">Techniques of AI, ULB, 2026. Software</span></p><p class="to"><a href="https://github.com/francescagrasso02/TechniquesOfAI">Code</a><a href="../../assets/wheelchair-scenario-1.html">Interactive map</a></p><figure class="drawn wide"><svg class="chart" viewBox="20 180 960 640" role="img"><title>Map of Brussels with a route from ULB to Gare du Midi</title>
+<image href="../../assets/wheelchair-streets.webp" x="20" y="180" width="960" height="640"/>
+<polyline points="720,699 712,699 707,694 707,692 700,687 693,676 683,656 681,649 677,641 672,636 670,630 664,624 639,610 631,603 625,590 624,579 621,575 605,575 574,549 545,535 536,534 535,531 531,528 452,490 449,487 449,470 388,397 379,389 357,360 332,353 327,347 327,343 322,332 294,309 289,307 289,305 279,295" class="route" stroke-width="7"/>
+<circle cx="720.2" cy="699.2" r="10" class="end" stroke-width="7"/><circle cx="278.8" cy="295" r="10" class="end" stroke-width="7"/>
+<text x="742" y="710" font-size="30" text-anchor="start" class="halo">ULB</text><text x="258" y="288" font-size="30" text-anchor="end" class="halo">Gare du Midi</text>
+</svg><figcaption>From ULB to Gare du Midi, on a street map with 24,680 nodes.</figcaption></figure>
+<h2>The problem</h2>
+<p>A normal route planner looks for the shortest or the fastest way. In a wheelchair, a steep street, a high kerb or a narrow pavement can make that way useless.</p>
+<h2>What I did</h2>
+<p>I built the part that everyone else's code stood on: downloading the map, adding the accessibility data to each street, and the settings. I also wrote the constraint-based planner and the program that runs the three planners on the same trips and compares them.</p>
+<h2>How it works</h2>
+<p>The program downloads only the area around the start and the end from OpenStreetMap. Every stretch of street then gets its slope, width, kerbs, surface and wheelchair tags.</p>
+<p>By default a route can't be steeper than 8% or narrower than 1.2 m. If no such route exists, the search area grows and the limits relax to 15% and 1.0 m. Some streets stay forbidden whatever happens.</p>
+<p>We compared three planners on the same map: A*, a constraint-based one (CSP) and one based on Markov decision processes (MDP).</p>
+<h2>Result</h2>
+<p>On eight trips across Brussels, A* and the MDP planner found a route every time, and the CSP planner seven times. To get there A* explored on average 19% of the nodes that Dijkstra's algorithm needs.</p>
+<figure class="drawn"><svg class="chart" width="100%" height="362" role="img"><title>Bar chart of the nodes explored on eight trips: A* explores between 8% and 37% of the nodes that Dijkstra&#x27;s algorithm does</title>
+<rect x="0" y="4" width="11" height="11" class="blue"/>
+<text x="18" y="14">A*</text>
+<rect x="52" y="4" width="11" height="11" class="grey"/>
+<text x="70" y="14">Dijkstra's algorithm</text>
+<text x="0" y="46">ULB to Gare du Midi</text>
+<text x="100%" y="46" text-anchor="end" class="soft tab">3,987 of 18,161</text>
+<rect x="0" y="54" width="100%" height="10" class="grey"><title>Dijkstra: 18,161 nodes</title></rect>
+<rect x="0" y="54" width="21.95%" height="10" class="blue"><title>A*: 3,987 nodes (22%)</title></rect>
+<text x="0" y="88">Flagey to Sainte-Catherine</text>
+<text x="100%" y="88" text-anchor="end" class="soft tab">4,205 of 16,802</text>
+<rect x="0" y="96" width="92.52%" height="10" class="grey"><title>Dijkstra: 16,802 nodes</title></rect>
+<rect x="0" y="96" width="23.15%" height="10" class="blue"><title>A*: 4,205 nodes (25%)</title></rect>
+<text x="0" y="130">Tour &amp; Taxis to Yser</text>
+<text x="100%" y="130" text-anchor="end" class="soft tab">1,411 of 5,465</text>
+<rect x="0" y="138" width="30.09%" height="10" class="grey"><title>Dijkstra: 5,465 nodes</title></rect>
+<rect x="0" y="138" width="7.77%" height="10" class="blue"><title>A*: 1,411 nodes (26%)</title></rect>
+<text x="0" y="172">Louise to Trône</text>
+<text x="100%" y="172" text-anchor="end" class="soft tab">320 of 3,013</text>
+<rect x="0" y="180" width="16.59%" height="10" class="grey"><title>Dijkstra: 3,013 nodes</title></rect>
+<rect x="0" y="180" width="1.76%" height="10" class="blue"><title>A*: 320 nodes (11%)</title></rect>
+<text x="0" y="214">Schuman to Cinquantenaire</text>
+<text x="100%" y="214" text-anchor="end" class="soft tab">194 of 1,609</text>
+<rect x="0" y="222" width="8.86%" height="10" class="grey"><title>Dijkstra: 1,609 nodes</title></rect>
+<rect x="0" y="222" width="1.07%" height="10" class="blue"><title>A*: 194 nodes (12%)</title></rect>
+<text x="0" y="256">Madou to Botanique</text>
+<text x="100%" y="256" text-anchor="end" class="soft tab">267 of 715</text>
+<rect x="0" y="264" width="3.94%" height="10" class="grey"><title>Dijkstra: 715 nodes</title></rect>
+<rect x="0" y="264" width="1.47%" height="10" class="blue"><title>A*: 267 nodes (37%)</title></rect>
+<text x="0" y="298">ULB to Bois de la Cambre</text>
+<text x="100%" y="298" text-anchor="end" class="soft tab">47 of 602</text>
+<rect x="0" y="306" width="3.31%" height="10" class="grey"><title>Dijkstra: 602 nodes</title></rect>
+<rect x="0" y="306" width="0.26%" height="10" class="blue"><title>A*: 47 nodes (8%)</title></rect>
+<text x="0" y="340">Grand Place to Bourse</text>
+<text x="100%" y="340" text-anchor="end" class="soft tab">28 of 269</text>
+<rect x="0" y="348" width="1.48%" height="10" class="grey"><title>Dijkstra: 269 nodes</title></rect>
+<rect x="0" y="348" width="0.15%" height="10" class="blue"><title>A*: 28 nodes (10%)</title></rect>
+</svg><figcaption>Nodes explored by A* and by Dijkstra's algorithm on the eight trips. A teammate wrote A* and this test.</figcaption></figure>
+<h2>Limits</h2>
+<p>OpenStreetMap often doesn't say how wide a pavement is or how high the kerb is, and the planner can only be as good as that. Nobody has tried these routes in a wheelchair, so this is a prototype and not something to rely on in the street.</p><p class="next"><a href="../../#projects">All projects</a><a href="../hr-fairness/">Next: Are AI recommendations equally achievable? →</a></p><p class="me">I'm Matteo Paolini, a mechatronics engineer. I graduate in February 2027 and I'm looking for a PhD or an R&amp;D position. <a href="../../#about">About me</a> · <a href="../../assets/Matteo-Paolini-CV.pdf">CV</a></p></main>
+<footer class="foot"><span>© 2026 Matteo Paolini. Made with AI, <a href="../../#interests">on purpose</a>.</span><a href="../../licenses.txt">Licences</a></footer>
+<script>
+{ const root=document.documentElement;
+  document.getElementById('theme').addEventListener('click',()=>{const d=root.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}});
+  const vs=document.querySelectorAll('[data-loop]');
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)vs.forEach(v=>v.controls=true); else{const play=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.4});vs.forEach(v=>play.observe(v))}
+}
+</script>
+</body>
+</html>

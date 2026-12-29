@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 140">
+<rect x="12" y="35" width="186" height="20" class="track"/><rect x="12" y="35" width="185.3" height="20" class="grey"/><text x="12" y="27" font-size="16">The paper</text><text x="198" y="27" font-size="16" text-anchor="end" class="num">99.6%</text>
+<rect x="12" y="97" width="186" height="20" class="track"/><rect x="12" y="97" width="87.2" height="20" class="blue"/><text x="12" y="89" font-size="16">My replication</text><text x="198" y="89" font-size="16" text-anchor="end" class="num">46.9%</text>
+</svg>

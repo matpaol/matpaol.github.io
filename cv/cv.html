@@ -1,116 +1,20 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Matteo Paolini — CV</title>
-<!-- Source of assets/Matteo-Paolini-CV.pdf. Edit here, then print to PDF (A4, no margins, background graphics on). -->
-<style>
-@page{size:A4;margin:0}
-:root{--ink:#0a0a0b;--gray:#5f5f66;--line:#e3e3e6;--blue:#2457ff}
-*{box-sizing:border-box}
-html,body{margin:0;background:#fff;color:var(--ink);font-family:"Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.page{width:210mm;min-height:297mm;padding:9mm 14mm 5mm}
-header{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding-bottom:9px;border-bottom:1px solid var(--line)}
-h1{font-size:26pt;line-height:1;letter-spacing:-.03em;margin:0;font-weight:750}
-.tag{font-size:10.5pt;margin-top:6px;color:var(--ink)}
-.contact{font-size:8.4pt;line-height:1.6;color:var(--gray);text-align:right;flex:0 0 auto}
-.contact a{color:var(--blue);text-decoration:none}
-h2{font-size:7.6pt;letter-spacing:.16em;font-weight:700;margin:8px 0 3px;color:var(--blue)}
-.item{margin:0 0 5px}
-.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.title{font-size:9.8pt;font-weight:650}
-.where{font-size:9pt;color:var(--gray);font-weight:400}
-.date{font-size:8.6pt;color:var(--gray);white-space:nowrap;font-variant-numeric:tabular-nums}
-ul{margin:3px 0 0;padding-left:13px}
-li{font-size:8.6pt;line-height:1.4;margin:1px 0}
-li::marker{color:var(--blue)}
-p.line{font-size:8.75pt;line-height:1.42;margin:3px 0 0}
-b{font-weight:650}
-.skills{display:grid;grid-template-columns:92px 1fr;gap:3px 10px;font-size:8.75pt;line-height:1.42}
-.skills dt{font-weight:650}.skills dd{margin:0}
-.foot{margin-top:6px;padding-top:5px;border-top:1px solid var(--line);font-size:8.2pt;color:var(--gray);display:flex;justify-content:space-between}
-</style>
-</head>
-<body><div class="page">
-<header>
-  <div><h1>Matteo Paolini</h1><div class="tag">Mechanical engineer · mechanical design, simulation &amp; robot learning</div></div>
-  <div class="contact">paolini134@gmail.com<br><a href="https://matpaol.github.io">matpaol.github.io</a> · <a href="https://github.com/matpaol">github.com/matpaol</a><br><a href="https://www.linkedin.com/in/matpaolini/">linkedin.com/in/matpaolini</a> · Brussels · EU citizen, open to relocation<br><b>Available from February 2027</b></div>
-</header>
-
-<h2>EXPERIENCE</h2>
-<div class="item">
-  <div class="row"><span class="title">Research Intern — Physical AI for robotic demining <span class="where">· Royal Military Academy, Brussels</span></span><span class="date">2026 – present</span></div>
-  <ul>
-    <li>Humanitarian demining: developing a reinforcement-learning policy (MuJoCo, teacher–student PPO) that decides which objects to remove, how and in what order, to extract a PFM-1 landmine safely from clutter; next: simulated UR5 and sim-to-real.</li>
-  </ul>
-</div>
-<div class="item">
-  <div class="row"><span class="title">Machinery Maintenance Assistant — seasonal <span class="where">· PM Macchine, Corropoli (IT)</span></span><span class="date">Summers 2016 – 2020</span></div>
-  <ul>
-    <li>Maintenance of leather-goods machinery (Adler, ATOM, Galli, OMAC) with experienced technicians or independently: sewing-machine hook timing, pneumatic troubleshooting, hydraulic seals, faulty sensors and control boards. Occasional support ongoing.</li>
-    <li>Designed and 3D-printed many custom fixtures; most recent: a fixture positioning trouser labels during sewing, in PLA with a high wall count for stiffness.</li>
-  </ul>
-</div>
-<div class="item">
-  <div class="row"><span class="title">Assembly &amp; Machine Calibration Intern <span class="where">· Co.Me.Ta. Srl, Montegranaro (IT)</span></span><span class="date">2019</span></div>
-  <p class="line">Assembled frames and integrated sensors, motors and electromechanical parts into industrial machines; final functional calibration.</p>
-</div>
-
-<div class="item">
-  <div class="row"><span class="title">Assembly &amp; Wiring Intern <span class="where">· Galli S.p.A., Vigevano (IT) — assembled and wired leather-goods machinery</span></span><span class="date">2018</span></div>
-</div>
-
-<h2>EDUCATION</h2>
-<div class="item">
-  <div class="row"><span class="title">M.Sc. Mechanical Engineering — Mechatronics <span class="where">· UNIVPM, Ancona · Erasmus at ULB &amp; VUB, Brussels (2025–26)</span></span><span class="date">2024 – Feb 2027</span></div>
-  <p class="line">Robotics, control system design, industrial automation, machine learning, composite structures, manufacturing.</p>
-</div>
-<div class="item">
-  <div class="row"><span class="title">B.Sc. Mechanical Engineering <span class="where">· UNIVPM, Ancona</span></span><span class="date">2021 – 2024</span></div>
-  <p class="line">Thesis: collision-free pick-and-place planning for the redundant 7-DOF TIAGo arm (MATLAB) — RRT parameter study and path shortcutting.</p>
-</div>
-
-<h2>SELECTED PROJECTS</h2>
-<div class="item">
-  <div class="row"><span class="title">Dual-arm object handover <span class="where">· Robotics II, VUB · academic project</span></span><span class="date">2025 – 2026</span></div>
-  <ul>
-    <li>Two Franka Panda arms pass a cube mid-air in Drake: offline handover-pose search from the arms' workspace intersection, IK, OMPL only where collisions are likely, 13-state coordinator.</li>
-  </ul>
-</div>
-<div class="item">
-  <div class="row"><span class="title">Soft tentacle gripper <span class="where">· VUB Brussels · team of 5, supervised by Prof. B. Vanderborght</span></span><span class="date">2025</span></div>
-  <ul>
-    <li>Owned the tentacle: chamber geometry in ANSYS with a 2nd-order <b>Ogden hyperelastic</b> silicone model; two-part 3D-printed casting mold with removable core.</li>
-    <li>Modular gripper with individually replaceable tentacles, integrated by the team on a 2-DOF arm (belt reductions from a 2.40 N·m torque requirement, Arduino pneumatics); public build guide and video.</li>
-  </ul>
-</div>
-<div class="item">
-  <div class="row"><span class="title">Apple Watch case — production study <span class="where">· UNIVPM · team of 2</span></span><span class="date">2025</span></div>
-  <ul>
-    <li>Reconstructed the Al 7005-T6 case in Siemens NX with functional GD&amp;T (±0.01 mm fits, Ø0.05 concentricity on the Ø3 H7 crown bore); full process route from laser blanking to tumbling.</li>
-    <li>Sized, on paper, a line for a <b>1,000,000 parts/year</b> target (1 laser, 89 CNC centers, 1 tumbler) from MRR and cutting power; removed a milling bottleneck by scheduling the fleet over four periods; Taylor tool-life and cost-per-part model.</li>
-  </ul>
-</div>
-<div class="item">
-  <div class="row"><span class="title">Re-testing a published bearing-fault classifier <span class="where">· Electrical machines &amp; drives, UNIVPM · academic project</span></span><span class="date">2026</span></div>
-  <ul>
-    <li>Reconstructed a DAE + CNN method (Sensors, 2021) on Paderborn motor-current data: <b>46.9%</b> accuracy vs the reported 99.6%. Identified SELU output clipping as the dominant error in my reconstruction (25.4% of samples unreachable); removing it raised AUC from 0.60 to 0.77, other training changes had no effect.</li>
-  </ul>
-</div>
-<div class="item">
-  <div class="row"><span class="title">Fault diagnosis on a multiphase plant <span class="where">· Smart Factories, UNIVPM · academic project</span></span><span class="date">2026</span></div>
-  <ul>
-    <li>Showed a global detector learns the operating point, not the fault; with leakage-free temporal splits a regime-conditioned Random Forest detects 502–515 of 523 faults with <b>0 false alarms</b> on 798 healthy samples.</li>
-  </ul>
-</div>
-<p class="line"><b>Also:</b> vacUUUm cordless vacuum (Siemens NX product design) · 1U CubeSat CFRP/aluminum structure (ANSYS ACP, in progress) · LPBF 316L metallography and Vickers testing · PLC elevator controller (GRAFCET).</p>
-
-<h2>SKILLS</h2>
-<dl class="skills">
-  <dt>Robotics &amp; ML</dt><dd>Python · MuJoCo · Gymnasium · Stable-Baselines3 · Drake · OMPL · scikit-learn · pytest · Git</dd>
-  <dt>Mechanical</dt><dd>Siemens NX · SolidWorks · ANSYS Workbench / ACP · hyperelastic FEA · GD&amp;T &amp; drawings · DFM · mold design · process planning</dd>
-  <dt>Prototyping</dt><dd>FDM 3D printing · silicone casting · Arduino · MATLAB / Simulink</dd>
-  <dt>Languages</dt><dd>Italian (native) · English (C1)</dd>
-</dl>
-<div class="foot"><span>Project details, figures and code: matpaol.github.io</span><span>October 2026</span></div>
-</div></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Matteo Paolini - CV</title><style>
+@page{size:A4;margin:10mm 13mm}*{box-sizing:border-box}
+body{font-family:Inter,"Liberation Sans",Arial,sans-serif;font-size:9pt;line-height:1.27;color:#1a1a1a;margin:0}
+h1{font-size:19pt;margin:0 0 1pt}.tag{color:#1f4e9c;font-weight:700;font-size:10.4pt;margin-bottom:2pt}
+.c{font-size:8.8pt;color:#333}a{color:inherit;text-decoration:none}
+h2{font-size:9.8pt;color:#1f4e9c;letter-spacing:.05em;border-bottom:.7pt solid #a9bddb;margin:5.5pt 0 2pt;padding-bottom:1pt}
+.r{display:flex;justify-content:space-between;gap:8pt;margin-top:2.5pt}.r b{font-weight:700}.r span{white-space:nowrap;color:#444}
+.s{font-style:italic;color:#444}ul{margin:1pt 0 0;padding-left:12pt}li{margin:0 0 1pt}
+.k{display:grid;grid-template-columns:98pt 1fr;row-gap:1.5pt}
+</style></head><body>
+<h1>Matteo Paolini</h1>
+<div class="tag">Mechatronics Engineer</div>
+<div class="c">Brussels, Belgium | EU citizen (Italian) | Available from February 2027<br>
+<a href="mailto:paolini134@gmail.com">paolini134@gmail.com</a> | Portfolio: <a href="https://matpaol.github.io">matpaol.github.io</a> | <a href="https://github.com/matpaol">github.com/matpaol</a> | <a href="https://www.linkedin.com/in/matpaolini/">linkedin.com/in/matpaolini</a></div>
+<h2>EXPERIENCE</h2><div class="r"><b>Research Intern, Robot Learning (M.Sc. thesis)</b><span>Jul 2026 – present</span></div><div class="s">Royal Military Academy, Robotics &amp; Autonomous Systems unit, Brussels, Belgium</div><div class="s">Mentor: Alessandra Miuccio, PhD researcher with Prof. Renaud Detry (KU Leuven)</div><ul><li>Designed a modular system (observer, decider, executor) for a UR5e that removes the objects around a landmine one at a time, with sim-to-real transfer as the goal.</li><li>Built the perception module: LiDAR and stereo-camera point clouds fused into a voxel map of the scene; trained a YOLO11 segmentation model on synthetic images.</li><li>Integrated GraspGen (grasp generation) and cuRobo (motion planning) in the executor.</li><li>Set up three pipelines: one for policy training, one for development and debugging in MuJoCo, and one in Gazebo with ROS 2 for the transfer to the real robot.</li><li>Calibrated real cameras and sensors; robot tests planned for January 2027.</li><li>Currently training the decision policy with a teacher–student scheme (imitation learning with DAgger, then PPO), the core of my thesis.</li></ul><div class="r"><b>Assembly, Wiring and Calibration Intern</b><span>2018 – 2019</span></div><div class="s">Co.Me.Ta. Srl and Galli S.p.A., Italy</div><ul><li>Assembled and wired industrial machinery, integrated sensors and motors, performed final calibration.</li></ul><div class="r"><b>Machinery Maintenance Assistant (seasonal)</b><span>Summers 2016 – 2020</span></div><div class="s">PM Macchine, Corropoli, Italy</div><ul><li>Maintained industrial machinery: pneumatics, seals, sensors and control boards; 3D-printed production fixtures.</li></ul><h2>EDUCATION</h2><div class="r"><b>M.Sc. Mechanical Engineering (Mechatronics)</b><span>2024 – Feb 2027 (expected)</span></div><div class="s">Università Politecnica delle Marche, Italy — average 29.5/30</div><ul><li>Erasmus year at Université libre de Bruxelles and Vrije Universiteit Brussel, 2025–2026.</li></ul><div class="r"><b>B.Sc. Mechanical Engineering</b><span>2020 – 2024</span></div><div class="s">Università Politecnica delle Marche, Italy — degree awarded October 2024</div><ul><li>Thesis: collision-free motion planning (RRT) for the 7-DOF arm of a TIAGo robot, MATLAB.</li></ul><h2>PROJECTS</h2><div class="r"><b>Dual-Arm Object Handover</b><span>Dec 2025 – Jan 2026</span></div><div class="s">Robotics II, Vrije Universiteit Brussel, Prof. Tom Verstraten</div><ul><li>Developed a Drake simulation in which two Franka Panda arms pass a cube in mid-air, with inverse kinematics, a state machine for coordination and OMPL planning for the approach.</li></ul><div class="r"><b>Pneumatic Soft Gripper</b><span>Sep 2025 – Jan 2026</span></div><div class="s">Mechatronics 1, Vrije Universiteit Brussel, Prof. Bram Vanderborght</div><ul><li>Designed the silicone tentacles, mold and modular holder in Siemens NX, using ANSYS to compare chamber geometries.</li><li>Built the gripper in a team of five and tested it on a 2-DOF arm, grasping and lifting an apple.</li></ul><div class="r"><b>Wheelchair-Accessible Routing in Brussels</b><span>2026</span></div><div class="s">Techniques of AI, Université libre de Bruxelles</div><ul><li>Built the OpenStreetMap graph, the CSP planner and the benchmark for a team comparison of CSP, A* and MDP planning.</li></ul><div class="r"><b>Bearing-Fault Classification</b><span>2026</span></div><div class="s">Electrical Machines, Università Politecnica delle Marche</div><ul><li>Reimplemented a published PyTorch model (99.6% reported, 46.9% reproduced) and analysed the causes of the gap.</li></ul><h2>SKILLS</h2><div class="k"><b>Robot learning</b><div>Imitation learning (behaviour cloning, DAgger), reinforcement learning (PPO), domain randomisation, PyTorch, Stable-Baselines3, MuJoCo</div>
+<b>Robotics</b><div>ROS 2, Gazebo, Drake, GraspGen, cuRobo, OMPL, inverse kinematics, sensor calibration</div>
+<b>Software</b><div>Python, MATLAB, Git, Linux, AI coding agents (used for most of the thesis code)</div>
+<b>Hardware</b><div>Siemens NX, SolidWorks, ANSYS, 3D printing, assembly and wiring</div>
+<b>Languages</b><div>Italian (native), English (working language)</div></div>
+<h2>REFERENCES</h2><div>Available on request</div></body></html>

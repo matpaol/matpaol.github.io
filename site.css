@@ -1,0 +1,39 @@
+/* Shared by every page. The rules of each home section sit next to its HTML, in home.html. */
+@font-face{font-family:Sans;src:url(fonts/sans.woff2) format('woff2');font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+:root{color-scheme:light;--bg:#fff;--ink:#17191b;--soft:#5d6164;--line:#e1e2e2;--mark:#8f9498;--blue:#1e3fd0;--dim:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#121416;--ink:#eceeee;--soft:#a3a9ad;--line:#2d3134;--mark:#6b7278;--blue:#a3b6ff;--dim:brightness(.86)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121416;--ink:#eceeee;--soft:#a3a9ad;--line:#2d3134;--mark:#6b7278;--blue:#a3b6ff;--dim:brightness(.86)}
+*{box-sizing:border-box;min-width:0} html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0 auto;padding:0 max(20px,env(safe-area-inset-left));max-width:940px;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:400 16.5px/1.58 Sans,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-weight:600;letter-spacing:-.018em;line-height:1.15;margin:0;text-wrap:balance} h1{font-size:clamp(30px,5vw,38px);letter-spacing:-.028em} h2{font-size:20px}
+p{margin:0;max-width:68ch;text-wrap:pretty} p+p{margin-top:12px} a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline;text-underline-offset:.2em} .soft{color:var(--soft)} b{font-weight:600}
+img,video{display:block;width:100%;height:auto} figure{margin:0} button,input{font:inherit;color:inherit} button{cursor:pointer;background:none;border:0;padding:0} :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px} h1:focus,article:focus{outline:0}
+.to{display:flex;flex-wrap:wrap;gap:0 20px;font-weight:500} .to a{padding-block:9px} .fit{object-fit:contain;background:#fff;filter:var(--dim)} p:not(.to) a,.also a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* header */
+.bar{display:flex;align-items:center;gap:6px 26px;padding-top:20px} .bar a{color:var(--ink);padding-block:10px} .bar nav{display:flex;gap:26px;margin-left:auto} .bar nav a[aria-current]{color:var(--blue);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.4em} .name{font-weight:600}
+#theme{width:44px;height:44px;display:grid;place-items:center;margin-right:-12px} #theme svg{width:19px;height:19px}
+main{flex:1;padding-block:clamp(36px,7vh,64px) 64px} main>section[hidden]{display:none} main>section>h1+p{margin-top:12px}
+@media(max-width:680px){.bar{flex-wrap:wrap;padding-top:10px}.bar nav{order:3;width:100%;margin:0;justify-content:space-between;gap:8px;font-size:15.5px;border-bottom:1px solid var(--line)}#theme{margin-left:auto}main{padding-top:32px}}
+@media(max-width:350px){.bar nav{font-size:14px}}
+
+/* footer */
+.foot{border-top:1px solid var(--line);padding:16px 0 28px;font-size:14.5px;color:var(--soft);display:flex;flex-wrap:wrap;gap:4px 20px} .foot span{margin-right:auto} .foot a{display:inline-block;padding-block:12px;margin-block:-12px;color:inherit;text-decoration:underline;text-underline-offset:.2em}
+
+/* project pages */
+.case{max-width:none} .case>h1{margin-top:6px} .case>.lead{font-size:19px;line-height:1.45;margin:12px 0 14px} .case .who{font-size:15.5px;line-height:1.5} .case .back{font-weight:500;display:inline-block;padding-block:9px}
+.case h2{margin:44px 0 10px} .case figure{margin:26px 0} .case figure img,.case figure video{max-width:calc(72vh*var(--w))} .case .plain img{background:#fff;filter:var(--dim);outline:1px solid var(--line);outline-offset:-1px} .case .half{max-width:560px}
+.case figcaption{font-size:14.5px;color:var(--soft);padding-top:7px;max-width:68ch;text-wrap:pretty} .case p>b:first-child{font-weight:600}
+/* A row shares its width by proportion (--w of each image, --s their sum), so every image has the same height and none is cropped. */
+.case .row{display:flex;flex-wrap:wrap;gap:24px 20px;margin:26px 0;max-width:calc(var(--s)*460px + 20px*(var(--n) - 1))} .case .row figure{margin:0;flex:var(--w) 1 0} .case .row img,.case .row video{max-width:none;aspect-ratio:var(--w)}
+.case .next{max-width:none;margin-top:52px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;font-weight:500} .next a{padding-block:9px}
+@media(max-width:680px){.case .row{gap:20px 12px}.case .row figure{flex-basis:calc(var(--w)*190px);max-width:calc(var(--w)*340px)}.case>figure.wide{margin-inline:-20px}.case>figure.wide figcaption{padding-inline:20px}}
+
+/* charts: SVG drawn inside the page. Text and bar heights are in px and widths in %, so the text keeps its size on a phone. */
+.chart{display:block;width:100%;overflow:visible;font-size:15px;fill:var(--ink)} .chart .num{font-weight:600} .chart .soft{fill:var(--soft);font-size:14px} .chart .tab{font-variant-numeric:tabular-nums}
+.chart .blue{fill:var(--blue)} .chart .grey{fill:var(--mark)} .chart .track{fill:var(--line)} .chart .on{fill:var(--bg);font-weight:600} .chart .ongrey{font-weight:600}
+.chart .line{stroke:var(--line)} .chart .ref{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4} .chart .gap{stroke:var(--bg);stroke-width:2} .chart .ring{fill:none;stroke:var(--soft);stroke-width:2}
+.chart .route{fill:none;stroke:var(--blue);stroke-linejoin:round;stroke-linecap:round} .chart .end{fill:var(--bg);stroke:var(--blue)} .chart .halo{font-weight:600;stroke:var(--bg);stroke-width:.35em;stroke-linejoin:round;paint-order:stroke}
+.chart[viewBox]{height:auto;overflow:hidden;outline:1px solid var(--line);outline-offset:-1px} .chart .curve{fill:none;stroke-linejoin:round} .chart .blueline{stroke:var(--blue)} .chart .greyline{stroke:var(--mark)} .chart .band{fill:var(--line);opacity:.5} .case .drawn{max-width:720px} .case .drawn.wide{max-width:none}
+.case .me{margin-top:36px;color:var(--soft);font-size:15.5px}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="360">
+<!-- Median L1 cost of the advice. Source: data/fairness/recourse_RF.csv and recourse_XGB.csv; same values as the original figure. The scale starts at 0.7. -->
+<circle cx="7" cy="10" r="6" class="ring"/>
+<text x="20" y="15">Random Forest</text>
+<circle cx="142" cy="10" r="4.5" class="blue"/>
+<text x="153" y="15">XGBoost</text>
+<text x="0" y="52" class="soft">Gender</text>
+<text x="0" y="79">Women</text>
+<text x="0" y="106">Men</text>
+<text x="0" y="145" class="soft">Age</text>
+<text x="0" y="172">Under 35</text>
+<text x="0" y="199">35 and over</text>
+<text x="0" y="238" class="soft">Marital status</text>
+<text x="0" y="265">Divorced</text>
+<text x="0" y="292">Married</text>
+<text x="0" y="319">Single</text>
+<svg x="36%" y="0" width="60%" height="100%" overflow="visible">
+  <line x1="0%" x2="0%" y1="62" y2="336" class="line"/>
+  <text x="0%" y="354" text-anchor="middle" class="soft">0.7</text>
+  <line x1="25%" x2="25%" y1="62" y2="336" class="line"/>
+  <text x="25%" y="354" text-anchor="middle" class="soft">0.8</text>
+  <line x1="50%" x2="50%" y1="62" y2="336" class="line"/>
+  <text x="50%" y="354" text-anchor="middle" class="soft">0.9</text>
+  <line x1="75%" x2="75%" y1="62" y2="336" class="line"/>
+  <text x="75%" y="354" text-anchor="middle" class="soft">1.0</text>
+  <line x1="100%" x2="100%" y1="62" y2="336" class="line"/>
+  <text x="100%" y="354" text-anchor="middle" class="soft">1.1</text>
+  <line x1="0" x2="100%" y1="74" y2="74" class="line"/>
+  <circle cx="53.98%" cy="74" r="6" class="ring"><title>Random Forest: 0.92</title></circle>
+  <circle cx="53.12%" cy="74" r="4.5" class="blue"><title>XGBoost: 0.91</title></circle>
+  <line x1="0" x2="100%" y1="101" y2="101" class="line"/>
+  <circle cx="37.32%" cy="101" r="6" class="ring"><title>Random Forest: 0.85</title></circle>
+  <circle cx="52.58%" cy="101" r="4.5" class="blue"><title>XGBoost: 0.91</title></circle>
+  <line x1="0" x2="100%" y1="167" y2="167" class="line"/>
+  <circle cx="44.09%" cy="167" r="6" class="ring"><title>Random Forest: 0.88</title></circle>
+  <circle cx="79%" cy="167" r="4.5" class="blue"><title>XGBoost: 1.02</title></circle>
+  <line x1="0" x2="100%" y1="194" y2="194" class="line"/>
+  <circle cx="39.60%" cy="194" r="6" class="ring"><title>Random Forest: 0.86</title></circle>
+  <circle cx="18.50%" cy="194" r="4.5" class="blue"><title>XGBoost: 0.77</title></circle>
+  <line x1="0" x2="100%" y1="260" y2="260" class="line"/>
+  <circle cx="33.33%" cy="260" r="6" class="ring"><title>Random Forest: 0.83</title></circle>
+  <circle cx="31.25%" cy="260" r="4.5" class="blue"><title>XGBoost: 0.82</title></circle>
+  <line x1="0" x2="100%" y1="287" y2="287" class="line"/>
+  <circle cx="44.45%" cy="287" r="6" class="ring"><title>Random Forest: 0.88</title></circle>
+  <circle cx="47.91%" cy="287" r="4.5" class="blue"><title>XGBoost: 0.89</title></circle>
+  <line x1="0" x2="100%" y1="314" y2="314" class="line"/>
+  <circle cx="52.58%" cy="314" r="6" class="ring"><title>Random Forest: 0.91</title></circle>
+  <circle cx="61.10%" cy="314" r="4.5" class="blue"><title>XGBoost: 0.94</title></circle>
+</svg>
+</svg>

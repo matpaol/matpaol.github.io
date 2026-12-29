@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 140">
+<text x="12" y="24" font-size="16" class="num">False alarms</text>
+<text x="12" y="50" font-size="14">Where faults were</text><text x="198" y="50" font-size="14" text-anchor="end" class="num">52.6%</text><rect x="12" y="57" width="186" height="16" class="track"/><rect x="12" y="57" width="97.8" height="16" class="blue"/>
+<text x="12" y="98" font-size="14">Everywhere else</text><text x="198" y="98" font-size="14" text-anchor="end" class="num">1.1%</text><rect x="12" y="105" width="186" height="16" class="track"/><rect x="12" y="105" width="2" height="16" class="blue"/>
+</svg>

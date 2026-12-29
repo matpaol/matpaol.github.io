@@ -2,10 +2,7 @@
 exclude:
   - README.md
   - GMAIL-SETUP.md
-  - design-reference.json
   - build.py
-  - site.json
-  - additions.css
-  - verified-base.html
+  - home.html
   - scripts
-  - "projects/*/project.json"
+  - "projects/*/text.md"

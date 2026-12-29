@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="318">
+<!-- Mean AUC, healthy against damaged; bars start at 0.5. Source: 03_indagine_replica.ipynb, summary table (auc_media). -->
+<text x="0" y="16">As in the paper</text>
+<text x="0" y="55" class="soft">Tuning the training</text>
+<text x="0" y="82">Bottleneck of 8</text>
+<text x="0" y="109">Bottleneck of 2</text>
+<text x="0" y="136">Early stopping</text>
+<text x="0" y="163">Weight decay</text>
+<text x="0" y="190">Batches of 512</text>
+<text x="0" y="229" class="soft">Removing the clipping</text>
+<text x="0" y="256">Linear output layer</text>
+<text x="0" y="283">Input scaled to fit</text>
+<svg x="43%" y="0" width="44%" height="100%" overflow="visible">
+  <line x1="0" x2="0" y1="0" y2="296" class="line"/>
+  <rect x="0" y="3" width="33.43%" height="17" class="grey"/>
+  <text x="33.43%" y="16.5" dx="8" class="num">0.600</text>
+  <rect x="0" y="69" width="31.67%" height="17" class="grey"/>
+  <text x="31.67%" y="82.5" dx="8" class="num">0.595</text>
+  <rect x="0" y="96" width="39%" height="17" class="grey"/>
+  <text x="39%" y="109.5" dx="8" class="num">0.617</text>
+  <rect x="0" y="123" width="33.40%" height="17" class="grey"/>
+  <text x="33.40%" y="136.5" dx="8" class="num">0.600</text>
+  <rect x="0" y="150" width="35.10%" height="17" class="grey"/>
+  <text x="35.10%" y="163.5" dx="8" class="num">0.605</text>
+  <rect x="0" y="177" width="33.43%" height="17" class="grey"/>
+  <text x="33.43%" y="190.5" dx="8" class="num">0.600</text>
+  <rect x="0" y="243" width="72.70%" height="17" class="blue"/>
+  <text x="72.70%" y="256.5" dx="8" class="num">0.718</text>
+  <rect x="0" y="270" width="91.63%" height="17" class="blue"/>
+  <text x="91.63%" y="283.5" dx="8" class="num">0.775</text>
+  <text x="0" y="313" class="soft">0.5, a coin toss</text>
+</svg>
+</svg>
