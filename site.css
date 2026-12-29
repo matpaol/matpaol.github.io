@@ -1,8 +1,7 @@
 /* Shared by every page. The rules of each home section sit next to its HTML, in home.html. */
 @font-face{font-family:Sans;src:url(fonts/sans.woff2) format('woff2');font-weight:400 700;font-stretch:75% 100%;font-display:swap}
 :root{color-scheme:light;--bg:#fff;--ink:#17191b;--soft:#5d6164;--line:#e1e2e2;--mark:#8f9498;--blue:#1e3fd0;--dim:none}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#121416;--ink:#eceeee;--soft:#a3a9ad;--line:#2d3134;--mark:#6b7278;--blue:#a3b6ff;--dim:brightness(.86)}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#121416;--ink:#eceeee;--soft:#a3a9ad;--line:#2d3134;--mark:#6b7278;--blue:#a3b6ff;--dim:brightness(.86)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121416;--ink:#eceeee;--soft:#a3a9ad;--line:#2d3134;--mark:#6b7278;--blue:#a3b6ff;--dim:brightness(.86)}}
 *{box-sizing:border-box;min-width:0} html{-webkit-text-size-adjust:100%;background:var(--bg)}
 body{margin:0 auto;padding:0 max(20px,env(safe-area-inset-left));max-width:940px;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:400 16.5px/1.58 Sans,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 h1,h2{font-weight:600;letter-spacing:-.018em;line-height:1.15;margin:0;text-wrap:balance} h1{font-size:clamp(30px,5vw,38px);letter-spacing:-.028em} h2{font-size:20px}
@@ -13,9 +12,8 @@ img,video{display:block;width:100%;height:auto} figure{margin:0} button,input{fo
 
 /* header */
 .bar{display:flex;align-items:center;gap:6px 26px;padding-top:20px} .bar a{color:var(--ink);padding-block:10px} .bar nav{display:flex;gap:26px;margin-left:auto} .bar nav a[aria-current]{color:var(--blue);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.4em} .name{font-weight:600}
-#theme{width:44px;height:44px;display:grid;place-items:center;margin-right:-12px} #theme svg{width:19px;height:19px}
 main{flex:1;padding-block:clamp(36px,7vh,64px) 64px} main>section[hidden]{display:none} main>section>h1+p{margin-top:12px}
-@media(max-width:680px){.bar{flex-wrap:wrap;padding-top:10px}.bar nav{order:3;width:100%;margin:0;justify-content:space-between;gap:8px;font-size:15.5px;border-bottom:1px solid var(--line)}#theme{margin-left:auto}main{padding-top:32px}}
+@media(max-width:680px){.bar{flex-wrap:wrap;padding-top:10px}.bar nav{order:3;width:100%;margin:0;justify-content:space-between;gap:8px;font-size:15.5px;border-bottom:1px solid var(--line)}main{padding-top:32px}}
 @media(max-width:350px){.bar nav{font-size:14px}}
 
 /* footer */

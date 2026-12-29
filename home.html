@@ -5,7 +5,6 @@
 <title>Matteo Paolini</title>
 <meta name="description" content="Mechatronics engineer in Brussels. Robot manipulation, simulation and mechanical design. Looking for a PhD, an R&amp;D position or an internship from February 2027.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#121416" media="(prefers-color-scheme:dark)">
 {{social}}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231e3fd0'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='white'%3EMP%3C/text%3E%3C/svg%3E">
@@ -15,8 +14,7 @@
 </head>
 <body>
 <header class="bar"><a class="name" href="#home">Matteo Paolini</a>
-<nav aria-label="Main"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#about">About</a></nav>
-<button id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button></header>
+<nav aria-label="Main"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#about">About</a></nav></header>
 <main>
 
 <style>
@@ -42,7 +40,7 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
   <div class="all"><h2>Projects</h2><ul>
     <li><a href="projects/tentacle/"><img src="assets/tentacle-grasp-poster.webp" alt="" loading="lazy">Soft tentacle gripper<br><span class="soft">Built, in a team of five</span></a></li>
     <li><a href="projects/maoh/"><img src="assets/maho-poster.jpg" alt="" loading="lazy">Dual-arm handover<br><span class="soft">Simulation</span></a></li>
-    <li><a href="#fixture"><img class="low" src="assets/sewing-fixture.webp" alt="" loading="lazy">Sewing fixture<br><span class="soft">Built</span></a></li>
+    <li><a href="projects/watch/"><img class="fit" src="assets/watch-case-drawing.webp" alt="" loading="lazy">A line for a million watch cases<br><span class="soft">On paper, in a team of two</span></a></li>
     <li><a href="projects/bearing-diagnosis/">{{chart bearing-diagnosis/thumb.svg}}A paper I couldn't replicate<br><span class="soft">Machine learning</span></a></li>
     <li><a href="projects/smart-factories/">{{chart smart-factories/thumb.svg}}Fault diagnosis on a water–air plant<br><span class="soft">Machine learning</span></a></li>
     <li><a href="projects/wheelchair-routing/">{{chart wheelchair-routing/thumb.svg}}Wheelchair routes in Brussels<br><span class="soft">Software, in a team of four</span></a></li>
@@ -58,7 +56,7 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
 .again{margin:0 0 24px;padding:10px 0 0;font-size:15.5px;color:var(--soft);max-width:none} .again::before{content:"↺ ";font-size:19px}
 .wip{display:inline-block;font-size:13px;line-height:1;font-weight:600;letter-spacing:0;color:var(--blue);border:1px solid;padding:4px 6px;vertical-align:middle;white-space:nowrap}
 .trio,.duo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-block:24px} .duo{grid-template-columns:repeat(2,minmax(0,1fr))} .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start;margin-top:14px} .pair>div>p:first-child{margin-top:0} .pair .chart{width:100%}
-.status h3{font-size:17px;margin:0} .status ul{margin:8px 0 0;padding-left:18px;font-size:16px} .status li{margin-top:5px}
+.moving{margin-top:32px;padding:14px 16px;border:1px solid var(--line);max-width:none} .part:focus{outline:0} .status h3{font-size:17px;margin:0} .status ul{margin:8px 0 0;padding-left:18px;font-size:16px} .status li{margin-top:5px}
 .note{margin-top:32px} .note h3{font-size:20px;margin:0} .note figure{margin-top:16px}
 .scroll{overflow-x:auto;margin-top:18px} .scroll table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4} .scroll th{text-align:left;font-weight:600} .scroll td,.scroll th{padding:11px 18px 11px 0;border-bottom:1px solid var(--line);vertical-align:top} .same td{color:var(--blue);font-weight:600} .cap{font-size:14.5px;color:var(--soft)}
 @media(max-width:680px){.four,.three,.trio,.duo,.pair{grid-template-columns:minmax(0,1fr)} .flow{gap:32px} .flow li+li::before{content:"↓";right:auto;left:50%;top:-26px;transform:translateX(-50%)} .trio,.pair{gap:24px} .scroll table{font-size:15px}}
@@ -68,7 +66,7 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
   <p>In humanitarian demining, the object that matters is often buried under others. Pull the wrong one and the pile shifts. My thesis, at the Royal Military Academy, is about teaching a robot arm to choose the order.</p>
   <p><b>The question:</b> how do you reward a robot so that it learns to clear a pile in the right order, without disturbing what lies underneath?</p>
   <p><b>Work in progress.</b> The robot already goes through the whole cycle in simulation, from the first look to the last object. The part that learns is still in training, and nothing has run on the real robot yet.</p>
-  <p class="soft">M.Sc. thesis, since July 2026. Mentor: Alessandra Miuccio, PhD researcher with Prof. Renaud Detry (KU Leuven).</p>
+  <p class="soft">Research internship in robotic demining, Brussels. Since July 2026, for my M.Sc. thesis.</p>
   <figure class="big"><video src="assets/thesis-run.mp4" poster="assets/thesis-run.webp" width="1200" height="674" muted loop playsinline preload="none" data-loop aria-label="Simulated UR5e arm on a Husky base clearing a tray of coloured objects, one at a time"></video><figcaption>One run in MuJoCo, sped up, with the scans between picks cut out. Three objects and the target leave the tray, two stay. Here a simple rule chooses the order, and nothing has run on the real robot yet.</figcaption></figure>
 
   <h2 class="part" id="cycle">How it works</h2>
@@ -93,19 +91,19 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
   <h2 class="part" id="execution">Execute: from a choice to a motion</h2>
   <div class="pair"><div><p><b>Suggest.</b> GraspGen, an existing neural network, looks at the points of the object and suggests ways to grasp it. A simpler method, based on the box around the object, adds more.</p>
   <p><b>Check.</b> My own check tries each one with the shape of the hand and its sensors, on the way in and on the way out. Any grasp that would hit the floor, the tray or another object is thrown away.</p>
-  <p><b>Plan.</b> cuRobo, an existing planner, picks one the arm can reach and plans the whole motion: above the object, straight down, close, lift, carry.</p></div>
-  <figure>{{chart thesis/grasps.svg | Bar chart of the grasps left at each step for one bowl: 3,075 suggested, 1,826 that fit the opening of the gripper, 9 free of collisions, 1 used}}<figcaption>The grasps for one bowl, from the first suggestions to the one it used. Just before, none of the 593 grasps for the target had passed, so the robot had to clear something else first.</figcaption></figure></div>
+  <p><b>Plan.</b> cuRobo, an existing planner, picks one the arm can reach and plans the whole motion: above the object, straight down, close, lift, carry.</p>
+  <p><b>Test.</b> I then tried the accepted grasps one by one in the physics of MuJoCo, and nine in ten lifted the object. The check is cautious. Many of the grasps it refuses for passing too close to another object would work too, but the hand touches the target more often.</p></div>
+  <figure>{{chart thesis/grasps.svg | Bar chart of the accepted grasps that lifted the object: 113 of 125 in all, 89 of 101 on everyday objects, 24 of 24 on the target}}<figcaption>Grasps accepted by my check that lifted the object, over 34 scenes in MuJoCo. One grasp at a time: lifted by 8 cm and held for two seconds.</figcaption></figure></div>
   <div class="duo"><figure><img src="assets/thesis-spheres.webp" width="720" height="540" alt="The simulated arm covered by translucent spheres: green on the arm, orange on the sensors, purple on the gripper" loading="lazy"><figcaption><b>The robot as cuRobo sees it:</b> a set of spheres. Checking the distance from a sphere is quick, so it can try many paths. This is an early version, the current one has fewer.</figcaption></figure><figure><video src="assets/thesis-grasp.mp4" poster="assets/thesis-grasp.webp" width="720" height="540" muted loop playsinline preload="none" data-loop aria-label="The arm picks a purple ball from the tray and puts it down outside"></video><figcaption><b>The result:</b> one object out of the tray, in MuJoCo.</figcaption></figure></div>
 
   <h2 class="part" id="pipelines">Two pipelines, one code</h2>
-  <p>The full pipeline does what the robot would do, and needs about 27 seconds of computing for each decision. That is slow if you want to learn from thousands of them. The training pipeline is the same code with some shortcuts that only a simulator allows, and needs about 15.</p>
+  <p>The full pipeline does what the robot would do, but it is slow if you want to learn from thousands of decisions. The training pipeline is the same code with some shortcuts that only a simulator allows, so it runs faster.</p>
   <div class="scroll"><table><thead><tr><th></th><th>Full</th><th>Training</th></tr></thead><tbody>
   <tr><th>Looking</th><td>The arm travels between the views</td><td>It jumps from one view to the next</td></tr>
   <tr><th>Tray and floor</th><td>Measured with the LiDAR</td><td>Known in advance</td></tr>
   <tr class="same"><th>Choice, grasps, planning</th><td colspan="2">The same in both</td></tr>
   <tr><th>Grasping</th><td>Physics on the whole robot</td><td>Physics on wrist and gripper only</td></tr>
   <tr><th>Carrying</th><td>To the drop zone, then checked with the LiDAR</td><td>The object vanishes once it is out of the tray</td></tr></tbody></table></div>
-  <p class="cap">Times measured on four scenes.</p>
 
   <h2 class="part" id="log">Gazebo: the step before the real robot</h2>
   <div class="pair"><div><p>MuJoCo is where I build and train. Gazebo is a second simulator, connected through ROS 2, the software that robots commonly run on. Sensors, arm and gripper change. The map, the decision and the grasp check stay the same.</p><p>The whole cycle runs there too, but it isn't reliable yet: objects still slip or get dropped on the way. That's what I'm working on now, together with the training.</p></div>
@@ -114,6 +112,7 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
 
   <h2 class="part" id="status">Where it stands</h2>
   <div class="trio status"><div><h3>Working, in simulation</h3><ul><li>The full cycle in MuJoCo, with a rule that chooses</li><li>The 3D map from cameras and LiDAR</li><li>The grasp check and the motion planning</li></ul></div><div><h3>In progress</h3><ul><li>Training the policy</li><li>Making the cycle reliable in Gazebo</li><li>Adding the errors of real sensors</li></ul></div><div><h3>Next</h3><ul><li>A benchmark of different reward functions</li><li>A benchmark of what the policy gets as input</li><li>First tests on the real robot</li></ul></div></div>
+  <p class="moving"><b>This page is updated all the time.</b> The project is still moving, so results and implementation can change from one day to the next. Last update: 29 December 2026.</p>
   <div class="early"><h2>Before this</h2><p>My B.Sc. thesis was on motion planning for the 7-joint arm of the TIAGo robot: picking and placing in a simulated hospital room without hitting anything. <a href="https://tesi.univpm.it/handle/20.500.12075/19390">Thesis at UNIVPM</a></p></div>
 </section>
 
@@ -128,10 +127,9 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
 <article id="handover"><figure><video src="assets/handover-loop.mp4" poster="assets/maho-poster.jpg" muted loop playsinline preload="none" data-loop aria-label="Two simulated arms passing a cube"></video></figure><div><h2>Dual-arm object handover</h2><p class="who"><b>Matteo Paolini</b><br><span class="soft">Robotics II, VUB, 2025–26. Simulation</span></p><p>Two Franka Panda arms pass a cube in mid-air, because neither can reach both tables. Planned and coordinated in Drake.</p><p class="to"><a href="projects/maoh/">Read more</a></p></div></article>
 </div><ul class="tiny"><li><b>State estimation for a car.</b> Filters that work out where the car is when the GPS drops out. MATLAB simulation, for the advanced control course at ULB, 2026.</li></ul>
 <h2 class="group" id="hardware">Machines and manufacturing</h2><div class="rows">
-<article id="fixture"><figure><img class="low" src="assets/sewing-fixture.webp" alt="Blue 3D-printed fixture on an industrial sewing machine" loading="lazy"></figure><div><h2>Sewing fixture</h2><p class="who"><b>Matteo Paolini</b><br><span class="soft">PM Macchine, Corropoli</span></p><p>A 3D-printed frame that holds a trouser label in place while it is sewn. PLA with thick walls, because it has to be stiff. It is the latest of several I have made there.</p></div></article>
 <article id="watch"><figure><img class="fit" src="assets/watch-case-drawing.webp" alt="Technical drawing of the watch case with sections and tolerances" loading="lazy"></figure><div><h2>A line for a million watch cases a year</h2><p class="who"><b>Matteo Paolini</b>, in a team of two<br><span class="soft">Manufacturing studies, UNIVPM, 2025. A study on paper</span></p><p>We redrew an aluminium smartwatch case and designed the line to machine it: process plan, tooling, capacity and cost.</p><p class="to"><a href="projects/watch/">Read more</a></p></div></article>
 <article id="vacuum"><figure><img class="fit" src="assets/vac-colors.webp" alt="The cordless vacuum in five colours" loading="lazy"></figure><div><h2>vacUUUm, a cordless vacuum</h2><p class="who"><b>Matteo Paolini</b>, in a team of five<br><span class="soft">Virtual prototyping, UNIVPM, 2025</span></p><p>From user needs to production drawings in Siemens NX, with an ergonomic check in Tecnomatix.</p><p class="to"><a href="projects/vacuuum/">Read more</a></p></div></article>
-</div><ul class="tiny"><li><b>Three-floor elevator controller.</b> PLC logic with call memory, nearest-call priority, overload and emergency stop. 2025.</li><li><b>1U CubeSat structure.</b> Carbon-fibre panels and aluminium rails, studied in ANSYS. The panels have 16 symmetric layers in 2 mm. In progress.</li></ul>
+</div><ul class="tiny"><li id="fixture"><b>Sewing fixtures.</b> Drawn in NX and 3D-printed for PM Macchine, to hold trouser labels in place while they are sewn.</li><li><b>Three-floor elevator controller.</b> PLC logic with call memory, nearest-call priority, overload and emergency stop. 2025.</li><li><b>1U CubeSat structure.</b> Carbon-fibre panels and aluminium rails, studied in ANSYS. The panels have 16 symmetric layers in 2 mm. In progress.</li></ul>
 <h2 class="group" id="data">Data and AI</h2><div class="rows">
 <article id="bearings"><figure>{{chart bearing-diagnosis/thumb.svg | Bar chart: 99.6% accuracy in the paper, 46.9% in the replication}}</figure><div><h2>A bearing-fault paper I couldn't replicate</h2><p class="who"><b>Matteo Paolini</b><br><span class="soft">Electrical machines and drives, UNIVPM, 2026</span></p><p>The paper reports 99.6% accuracy from motor current. I rebuilt the method and got 46.9%. The network can't output the lowest values of the signal, so what it measured was mostly its own clipping.</p><p class="to"><a href="projects/bearing-diagnosis/">Read more</a><a href="https://github.com/matpaol/MacchineEdAzionamentiExam">Code</a><a href="https://doi.org/10.3390/s21248453">Original paper</a></p></div></article>
 <article id="faults"><figure>{{chart smart-factories/thumb.svg | Bar chart of the false alarms: 52.6% in the regime with the faults, 1.1% in the other 44}}</figure><div><h2>Fault diagnosis on a water–air plant</h2><p class="who"><b>Matteo Paolini</b><br><span class="soft">Smart factories, UNIVPM, 2026</span></p><p>A detector can look good by learning the operating point instead of the fault. I tested for that, then built one that catches at least 502 of 523 faults with no false alarms on 798 healthy samples.</p><p class="to"><a href="projects/smart-factories/">Read more</a></p></div></article>
@@ -141,31 +139,33 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
 
 
 <style>
-.likes{margin:28px 0 0;padding:0;list-style:none} .likes h2{font-size:20px} .likes li p.soft{font-size:15.5px} .jobs h2+p{margin-top:2px} .likes li{display:grid;grid-template-columns:250px minmax(0,1fr);gap:4px 26px;padding-block:20px;border-top:1px solid var(--line)} 
-@media(max-width:680px){.likes li{grid-template-columns:minmax(0,1fr)}}
+.block{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 32px;margin-top:clamp(32px,5vh,44px);padding-top:24px;border-top:1px solid var(--line)} .block h2{font-size:20px;line-height:1.4} .block ul{list-style:none;margin:0;padding:0;display:grid;gap:24px} .block li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:baseline} .block h3{font-size:17px;line-height:1.5;margin:0} .block li p{grid-column:1/-1;margin:0} .block li p.soft,.when{font-size:15.5px} .when{color:var(--soft);white-space:nowrap}
+@media(max-width:680px){.block{grid-template-columns:minmax(0,1fr);gap:14px} .block li{grid-template-columns:minmax(0,1fr)} .when{order:-1}}
 </style>
-<section id="about" data-title="About" hidden><h1 tabindex="-1">About</h1><p>Where I've worked, what I've studied and what I like outside the lab.</p>
-<h2 class="group">Experience</h2><ul class="likes jobs">
-  <li><p class="soft">Jul 2026 – now</p><div><h2>Research intern</h2><p class="soft">Royal Military Academy, Brussels</p><p>M.Sc. thesis on robot learning for humanitarian demining. <a href="#research">More under Research</a>.</p></div></li>
-  <li><p class="soft">2018 – 2019</p><div><h2>Assembly, wiring and calibration intern</h2><p class="soft">Co.Me.Ta., Montegranaro, and Galli, Vigevano</p><p>I put together and wired industrial machines, fitted sensors and motors, and did the final calibration.</p></div></li>
-  <li><p class="soft">Summers 2016 – 2020</p><div><h2>Machine maintenance</h2><p class="soft">PM Macchine, Corropoli</p><p>Industrial machines for leather goods: hook timing, pneumatics, seals, sensors and control boards. Later I also designed and printed <a href="#fixture">fixtures</a> for them, and I still help with technical problems now and then.</p></div></li>
-</ul>
-<h2 class="group">Education</h2><ul class="likes jobs">
-  <li><p class="soft">2024 – Feb 2027</p><div><h2>M.Sc. in Mechanical Engineering, Mechatronics</h2><p class="soft">Università Politecnica delle Marche, Ancona</p><p>With a year in Brussels, at ULB and VUB, in 2025–26.</p></div></li>
-  <li><p class="soft">2020 – 2024</p><div><h2>B.Sc. in Mechanical Engineering</h2><p class="soft">Università Politecnica delle Marche, Ancona</p><p>Thesis on motion planning for the arm of the TIAGo robot.</p></div></li>
-</ul>
-<h2 class="group">Good to know</h2><ul class="likes jobs">
-  <li><p class="soft">Languages</p><div><p>Italian (native) and English (C1).</p></div></li>
-  <li><p class="soft">Robotics and learning</p><div><p>Python, PyTorch, scikit-learn, MuJoCo, Gymnasium, Stable-Baselines3, ROS and Gazebo, Drake, OMPL, MATLAB and Simulink.</p></div></li>
-  <li><p class="soft">Design and manufacturing</p><div><p>Siemens NX, SolidWorks, ANSYS Workbench, Tecnomatix, GD&amp;T, 3D printing.</p></div></li>
-  <li><p class="soft">Availability</p><div><p>From February 2027. EU citizen, open to relocation.</p></div></li>
-</ul>
-<h2 class="group" id="interests">Outside the lab</h2><ul class="likes">
-  <li><h2>Chess</h2><div><p>There's a robot hidden on this site, if you want a game. You can play against Stockfish, against a copy of me, or against a copy of yourself.</p><p class="to"><a href="#chess">Play the robot</a></p></div></li>
-  <li><h2>Stories from history</h2><p>I like history best when someone tells it as a story.</p></li>
-  <li><h2>Behavioural economics</h2><p>Why people choose what they choose, even when it makes no sense on paper.</p></li>
-  <li><h2>3D printing</h2><p>Moulds, fixtures, connectors. If a part doesn't exist, I'd rather print it than work around it. <a href="#hardware">A few are among the projects</a>.</p></li>
-  <li><h2>Making things with AI</h2><p>This site is one of them. I decided what it should be and say; Claude, Anthropic's AI, wrote most of the code and drafted the text with me.</p></li></ul></section>
+<section id="about" data-title="About" hidden><h1 tabindex="-1">About</h1>
+<p>I'm a mechatronics engineer from Italy, based in Brussels. I'm available from February 2027, I'm an EU citizen and I'm open to relocation. I speak Italian and English (C1).</p>
+<p class="to"><a href="assets/Matteo-Paolini-CV.pdf">CV</a><a href="https://www.linkedin.com/in/matpaolini/">LinkedIn</a></p>
+<div class="block"><h2>Experience</h2><ul>
+  <li><h3>Research intern</h3><span class="when">Jul 2026 – now</span><p class="soft">Royal Military Academy, Brussels</p><p>M.Sc. thesis on robot learning for humanitarian demining. <a href="#research">More under Research</a>.</p></li>
+  <li><h3>Assembly, wiring and calibration intern</h3><span class="when">2018 – 2019</span><p class="soft">Galli, Vigevano, and Co.Me.Ta., Montegranaro</p><p>I put together and wired industrial machines, fitted sensors and motors, and did the final calibration.</p></li>
+  <li><h3>Machine maintenance</h3><span class="when">Summers 2016 – 2020</span><p class="soft">PM Macchine, Corropoli</p><p>Industrial machines for leather goods: hook timing, pneumatics, seals, sensors and control boards. I still help with technical problems now and then.</p></li>
+</ul></div>
+<div class="block"><h2>Education</h2><ul>
+  <li><h3>M.Sc. in Mechanical Engineering, Mechatronics</h3><span class="when">2024 – Feb 2027</span><p class="soft">Università Politecnica delle Marche, Ancona</p><p>With a year in Brussels, at ULB and VUB, in 2025–26.</p></li>
+  <li><h3>B.Sc. in Mechanical Engineering</h3><span class="when">2020 – 2024</span><p class="soft">Università Politecnica delle Marche, Ancona</p><p>Thesis on motion planning for the arm of the TIAGo robot.</p></li>
+</ul></div>
+<div class="block"><h2>Tools</h2><ul>
+  <li><h3>Robotics</h3><p>MuJoCo, ROS and Gazebo, Drake, OMPL, MATLAB and Simulink</p></li>
+  <li><h3>Machine learning</h3><p>Python, PyTorch, scikit-learn, Gymnasium, Stable-Baselines3</p></li>
+  <li><h3>Design and manufacturing</h3><p>Siemens NX, SolidWorks, ANSYS Workbench, Tecnomatix, GD&amp;T, 3D printing</p></li>
+</ul></div>
+<div class="block"><h2 id="interests">Outside the lab</h2><ul>
+  <li><h3>Chess</h3><p>There's a robot hidden on this site, if you want a game. <a href="#chess">Play the robot</a></p></li>
+  <li><h3>Stories from history</h3><p>I like history best when someone tells it as a story.</p></li>
+  <li><h3>Behavioural economics</h3><p>Why people choose what they choose, even when it makes no sense on paper.</p></li>
+  <li><h3>3D printing</h3><p>If a part doesn't exist, I'd rather print it than work around it.</p></li>
+</ul></div>
+</section>
 
 <style>
 #chess>p{max-width:62ch} .table{position:relative;margin-top:12px} #board{display:block;width:100%;height:min(62vh,540px);min-height:380px;opacity:0;transition:opacity .5s;touch-action:manipulation} .ready #board{opacity:1}
@@ -184,11 +184,11 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
     <p id="note"><span id="told" aria-live="polite"></span> <span id="count" class="soft" aria-hidden="true"></span></p><div id="sure" hidden><button type="button" id="yes" aria-describedby="told">Start a new game</button><button type="button" id="no" aria-describedby="told">Keep playing</button></div></div>
   <div class="table"><canvas id="board" role="img" aria-label="Chessboard with a robot arm that plays the white pieces. You can type your moves below."></canvas><p id="wait">Setting up the board</p></div>
   <div class="under"><div class="turn"><p id="say" aria-live="polite">&nbsp;</p><p id="foe" class="soft">Against Stockfish</p></div><form id="type"><label for="mv" class="soft">Or type a move</label><input id="mv" name="move" placeholder="e5" autocomplete="off" autocapitalize="off" spellcheck="false"><button>Play</button></form><button id="again">New game</button></div>
-  <div class="about"><p>The copies learn style, not strength, so you can beat them. They use only public games. This site has no connection with chess.com or its players.</p>
+  <div class="about"><p>The copies learn style, not strength, so you can beat them. They use only public games. This site has no connection with chess.com or its players. The board uses open-source software: <a href="licenses.txt">licences</a>.</p>
     <details><summary>How the copies work</summary><p>It's imitation learning, the same idea used to teach robots from demonstrations, at its smallest. Positions the player has met before go into a book. For the rest, a small model learns what they tend to do: take a piece, save one, push forward, castle. One game in eight is kept aside to check how often it guesses right. Everything runs in your browser and nothing is saved.</p></details></div>
 </section>
 </main>
-<footer class="foot"><span>© 2026 Matteo Paolini. Made with AI, <a href="#interests">on purpose</a>.</span><a href="licenses.txt">Licences</a></footer>
+<footer class="foot"><span>© 2026 Matteo Paolini</span></footer>
 <script>
 {
   const root=document.documentElement, views=[...document.querySelectorAll('main>section')], nav=[...document.querySelectorAll('.bar nav a')], still=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -227,7 +227,6 @@ article[id],h2[id]{scroll-margin-top:12px} main>section{scroll-margin-top:200px}
     $('no').addEventListener('click',()=>{const o=next;ask(null);tell('');o.from.focus({preventScroll:true})});
     addEventListener('engine',e=>{if(foe===house)$('foe').textContent=e.detail?'Against Stockfish':"Against a simpler engine, because Stockfish didn't load"}); }
   document.getElementById('egg').addEventListener('click',()=>location.hash='chess');
-  document.getElementById('theme').addEventListener('click',()=>{const d=root.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}});
   const vs=document.querySelectorAll('[data-loop]');
   if(still)vs.forEach(v=>v.controls=true); else{const play=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.4});vs.forEach(v=>play.observe(v))}
 }

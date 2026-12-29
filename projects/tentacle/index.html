@@ -5,17 +5,16 @@
 <title>Soft tentacle gripper · Matteo Paolini</title>
 <meta name="description" content="Four hollow silicone fingers that curl around fruit when you pump air in. I designed the fingers and the mould, ran the simulations and did the 3D printing.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#121416" media="(prefers-color-scheme:dark)">
 <link rel="canonical" href="https://matpaol.github.io/projects/tentacle/"><meta property="og:type" content="website"><meta property="og:site_name" content="Matteo Paolini"><meta property="og:title" content="Soft tentacle gripper · Matteo Paolini"><meta property="og:description" content="Four hollow silicone fingers that curl around fruit when you pump air in. I designed the fingers and the mould, ran the simulations and did the 3D printing."><meta property="og:url" content="https://matpaol.github.io/projects/tentacle/"><meta property="og:image" content="https://matpaol.github.io/assets/og-card.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231e3fd0'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='white'%3EMP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../site.css?v=eb835ac13e">
+<link rel="stylesheet" href="../../site.css?v=40cd402930">
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"4b2e7c8361d5458f8de2fc44bc58b2a4"}'></script><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","z489tdghd6");</script>
 </head>
 <body>
 <header class="bar"><a class="name" href="../../">Matteo Paolini</a>
-<nav aria-label="Main"><a href="../../#research">Research</a><a href="../../#projects" aria-current="true">Projects</a><a href="../../#about">About</a></nav>
-<button id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button></header>
+<nav aria-label="Main"><a href="../../#research">Research</a><a href="../../#projects" aria-current="true">Projects</a><a href="../../#about">About</a></nav></header>
 <main class="case"><a class="back" href="../../#projects">← Projects</a><h1 tabindex="-1">Soft tentacle gripper</h1><p class="lead">Four hollow silicone fingers that curl around fruit when you pump air in. I designed the fingers and the mould, ran the simulations and did the 3D printing.</p><p class="who"><b>Matteo Paolini</b>, in a team of five<br><span class="soft">Mechatronics project with Prof. Bram Vanderborght, VUB / ULB, autumn 2025. Built</span></p><p class="to"><a href="https://www.youtube.com/watch?v=5TBewZ9wyTY">Video</a><a href="https://www.instructables.com/Tentacle-Robotic-Gripper/">Build guide</a></p><figure class="wide" style="--w:1.774"><video src="../../assets/tentacle-grasp.mp4" poster="../../assets/tentacle-grasp-poster.webp" width="958" height="540" muted loop data-loop playsinline preload="none" aria-label="The gripper closing around an apple and lifting it"></video><figcaption>The four fingers pick up an apple and let it go.</figcaption></figure>
 <h2>The problem</h2>
 <p>Fruit is still mostly sorted by hand. It bruises easily and no two pieces have the same shape, so a rigid gripper either damages it or needs a new tool for each product. We had to build a cheap soft gripper that could lift a small fruit, about 200 g, on a simple robot arm.</p>
@@ -55,10 +54,9 @@
 <p>The core never sat quite in the centre of the printed mould, so one wall came out thicker than the other. For a finger that bends because its walls differ, that is the worst place to have an error. I would machine the mould, give the core a proper seat, and measure how much a real finger bends at each pressure.</p>
 <p>The fingers were also less durable than we had hoped. We had no vacuum chamber to take the air bubbles out of the silicone, and we had to move the moulds around while it was still setting.</p>
 <p>The rest had its own problems. None of the pumps we tried was good enough, so the gripper runs on the lab's compressed air. The shoulder needed a weight on it to stay still, and the right belts didn't arrive in time, so we made our own.</p><p class="next"><a href="../../#projects">All projects</a><a href="../maoh/">Next: Dual-arm object handover →</a></p><p class="me">I'm Matteo Paolini, a mechatronics engineer. I graduate in February 2027 and I'm looking for a PhD, an R&amp;D position or an internship. <a href="../../#about">About me</a> · <a href="../../assets/Matteo-Paolini-CV.pdf">CV</a></p></main>
-<footer class="foot"><span>© 2026 Matteo Paolini. Made with AI, <a href="../../#interests">on purpose</a>.</span><a href="../../licenses.txt">Licences</a></footer>
+<footer class="foot"><span>© 2026 Matteo Paolini</span></footer>
 <script>
 { const root=document.documentElement;
-  document.getElementById('theme').addEventListener('click',()=>{const d=root.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}});
   const vs=document.querySelectorAll('[data-loop]');
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)vs.forEach(v=>v.controls=true); else{const play=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.4});vs.forEach(v=>play.observe(v))}
 }

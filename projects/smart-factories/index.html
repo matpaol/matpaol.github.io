@@ -5,17 +5,16 @@
 <title>Fault diagnosis on a water–air plant · Matteo Paolini</title>
 <meta name="description" content="A detector can look good by learning the operating point instead of the fault. I tested for that before trusting it.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#121416" media="(prefers-color-scheme:dark)">
 <link rel="canonical" href="https://matpaol.github.io/projects/smart-factories/"><meta property="og:type" content="website"><meta property="og:site_name" content="Matteo Paolini"><meta property="og:title" content="Fault diagnosis on a water–air plant · Matteo Paolini"><meta property="og:description" content="A detector can look good by learning the operating point instead of the fault. I tested for that before trusting it."><meta property="og:url" content="https://matpaol.github.io/projects/smart-factories/"><meta property="og:image" content="https://matpaol.github.io/assets/og-card.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231e3fd0'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='white'%3EMP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../site.css?v=eb835ac13e">
+<link rel="stylesheet" href="../../site.css?v=40cd402930">
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"4b2e7c8361d5458f8de2fc44bc58b2a4"}'></script><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","z489tdghd6");</script>
 </head>
 <body>
 <header class="bar"><a class="name" href="../../">Matteo Paolini</a>
-<nav aria-label="Main"><a href="../../#research">Research</a><a href="../../#projects" aria-current="true">Projects</a><a href="../../#about">About</a></nav>
-<button id="theme" aria-label="Switch between light and dark"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button></header>
+<nav aria-label="Main"><a href="../../#research">Research</a><a href="../../#projects" aria-current="true">Projects</a><a href="../../#about">About</a></nav></header>
 <main class="case"><a class="back" href="../../#projects">← Projects</a><h1 tabindex="-1">Fault diagnosis on a water–air plant</h1><p class="lead">A detector can look good by learning the operating point instead of the fault. I tested for that before trusting it.</p><p class="who"><b>Matteo Paolini</b><br><span class="soft">Smart factories, UNIVPM, 2026. Machine learning on public data</span></p><figure class="drawn" style="--w:1.500"><svg class="chart" width="100%" height="142" role="img"><title>Bar chart: 52.6% false alarms in the reference regime, 1.1% in the other 44</title>
 <text x="0" y="14">Regime where the faults were recorded</text>
 <rect x="0" y="23" width="100%" height="22" class="track"/>
@@ -43,10 +42,9 @@
 <p>I also tried a method that learns only what normal looks like and flags anything unusual (Local Outlier Factor). It failed, because the faulty samples sat closer together than the healthy ones. To the method, they looked like the normal ones.</p>
 <h2>Limits</h2>
 <p>The faults come from one regime and one severity, and the training and test blocks come from the same recordings. The approach works on this dataset. I haven't shown that it would catch a new fault on another day.</p><p class="next"><a href="../../#projects">All projects</a><a href="../wheelchair-routing/">Next: Wheelchair routes in Brussels →</a></p><p class="me">I'm Matteo Paolini, a mechatronics engineer. I graduate in February 2027 and I'm looking for a PhD, an R&amp;D position or an internship. <a href="../../#about">About me</a> · <a href="../../assets/Matteo-Paolini-CV.pdf">CV</a></p></main>
-<footer class="foot"><span>© 2026 Matteo Paolini. Made with AI, <a href="../../#interests">on purpose</a>.</span><a href="../../licenses.txt">Licences</a></footer>
+<footer class="foot"><span>© 2026 Matteo Paolini</span></footer>
 <script>
 { const root=document.documentElement;
-  document.getElementById('theme').addEventListener('click',()=>{const d=root.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}});
   const vs=document.querySelectorAll('[data-loop]');
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)vs.forEach(v=>v.controls=true); else{const play=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.4});vs.forEach(v=>play.observe(v))}
 }

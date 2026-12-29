@@ -31,3 +31,5 @@ The first lines are `title`, `summary`, `people`, `context` and, if any, `links`
 
 A new project also needs a line in `PROJECTS` in `build.py` and a card in `home.html`.
 A new thesis note goes in the `note` block of the Gazebo part (`id="log"`), inside Research in `home.html`.
+
+After a change to Research, also change the "Last update" date near the end of that section in `home.html`.

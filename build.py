@@ -20,7 +20,6 @@ REDIRECTS = {'work.html': './#projects', 'projects/robot-manipulation-rl/index.h
 ANALYTICS = '''<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"4b2e7c8361d5458f8de2fc44bc58b2a4"}'></script><script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","z489tdghd6");</script>'''
 home = (ROOT / 'home.html').read_text()
 css_version = hashlib.sha256((ROOT / 'site.css').read_bytes()).hexdigest()[:10]
-THEME = re.search(r'<script>try\{const t=localStorage.*?</script>', home).group(0)
 ICON = re.search(r'<link rel="icon"[^>]*>', home).group(0)
 HEADER = re.search(r'<header class="bar">.*?</header>', home, re.S).group(0)
 FOOTER = re.search(r'<footer class="foot">.*?</footer>', home, re.S).group(0)
@@ -120,7 +119,6 @@ ABOUT = '<p class="me">I\'m Matteo Paolini, a mechatronics engineer. I graduate 
 
 SCRIPT = '''<script>
 { const root=document.documentElement;
-  document.getElementById('theme').addEventListener('click',()=>{const d=root.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}});
   const vs=document.querySelectorAll('[data-loop]');
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)vs.forEach(v=>v.controls=true); else{const play=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.4});vs.forEach(v=>play.observe(v))}
 }
@@ -138,7 +136,7 @@ def shell(title, text, main, path, up='../../', extra='', group=''):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(text)}">
 <meta name="viewport" content="width=device-width,initial-scale=1">{extra}
-{THEME}
+
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#121416" media="(prefers-color-scheme:dark)">
 {social(title, text, path)}
 {ICON}
